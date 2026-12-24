@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var PLUGIN_NAME = '∑xcLusi√e movie repozitorium';
+  var PLUGIN_NAME = '∑xcLusi√e';
   var PLUGIN_VERSION = '1.0.0';
 
   function startPlugin() {
